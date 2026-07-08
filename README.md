@@ -44,4 +44,4 @@ I am a passionate **Artificial Intelligence & Data Science student** and **Freel
 ---
 
 ### 🤝 Connect with Me
-- 💼 **LinkedIn:** [Irshadh Ahamed](www.linkedin.com/in/irshadh-ahamed-6684b9398)
+- 💼 **LinkedIn:** (www.linkedin.com/in/irshadh-ahamed-6684b9398)
